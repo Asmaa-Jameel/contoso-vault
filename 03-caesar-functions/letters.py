@@ -1,5 +1,5 @@
 
-# -- a function that counts the letters in a message--
+# -- a function that counts the letters in a message --
 
 message: str = input("Message: ")
 
