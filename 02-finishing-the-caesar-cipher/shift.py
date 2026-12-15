@@ -30,7 +30,7 @@ for character in message:
     else:
         ciphertext += character          
 
-print("Ciphertext: ",ciphertext)
+print("Ciphertext:",ciphertext)
 
 
 # -- Decryption --
@@ -55,7 +55,7 @@ for character in ciphertext:
     else:
         plaintext += character          
 
-print("Plaintext: ",plaintext)
+print("Plaintext:",plaintext)
 
 
 assert message == plaintext, "The encryption - decryption loop dosen't work"

@@ -53,7 +53,7 @@ def encrypt (message: str, key: int) -> str :
         return ciphertext 
 
 ciphertext: str = encrypt(message, key)
-print ("Ciphertext:" , ciphertext)
+print ("Ciphertext:", ciphertext)
 
 
 
@@ -64,12 +64,10 @@ def decrypt (ciphertext: str, key: int) -> str :
      
 
 plaintext: str = decrypt(ciphertext, key)
-print ("Plaintext:" , plaintext)
+print ("Plaintext:", plaintext)
 
 
 assert message == plaintext
-
-
 
 
 
