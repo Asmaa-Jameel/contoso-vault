@@ -10,7 +10,4 @@ def count_letters(message: str) -> int:
             count +=  1
     return count
 
-# count:int = count_letters(message)
-# print ("Letters: ", count)
-
 print ("Letters:", count_letters(message))
