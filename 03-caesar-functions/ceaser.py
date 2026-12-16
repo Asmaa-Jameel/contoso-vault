@@ -20,7 +20,7 @@ def shift_char(character: str, key: int) -> str :
         if character.isupper():
             postion: int = ord(character) - start_upper                   
             shifted_postion: int = start_upper + ((postion + key) % alphabet_size)
-                                                                 
+
         else:          
             postion: int = ord(character) - start_lower                   
             shifted_postion: int = start_lower + ((postion + key) % alphabet_size)
@@ -47,7 +47,6 @@ def decrypt (ciphertext: str, key: int) -> str :
      
 plaintext: str = decrypt(ciphertext, key)
 print ("Plaintext:", plaintext)
-
 
 assert message == plaintext
 
