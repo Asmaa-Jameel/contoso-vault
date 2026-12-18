@@ -1,5 +1,5 @@
 
-# --- wrap around ✅ Uppercase letter ✅ lowercase letter ✅ characters (ignored) ✅ All using the functions (strinf methods and modulus) ✅---
+# --- wrap around ✅ Uppercase letter ✅ lowercase letter ✅ characters (ignored) ✅ All using the functions (string methods and modulus) ✅---
 
 alphabet_size: int =  26
 
@@ -40,7 +40,7 @@ ciphertext: str = encrypt(message, key)
 print ("Ciphertext:", ciphertext)
 
 
-# # -- Decrypt function --
+# -- Decrypt function --
 
 def decrypt (ciphertext: str, key: int) -> str :
      return encrypt(ciphertext, -key)
