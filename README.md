@@ -32,5 +32,6 @@ Do these once, in Session 01:
 | `04-modules-and-main-guard/`                   | Session 05 | Keep your `caesar.py` and `vault.py` from class.                 |
 | `05-lists-dicts-and-documents/`                | Session 06 | Keep your `caesar.py` and `vault.py` from class. |
 | `mid-term/`                                    | Session 06 | Build `vault.py` and `trains.py` for the mid-term, and check them against the Mid-term Assessment PDF on the LMS. |
+| `06-files-json-and-classes/`                   | Session 07 | Keep your `caesar.py`, `vault.py` and `models.py` from class. |
 
 The folder for each later session arrives here before that session starts.
